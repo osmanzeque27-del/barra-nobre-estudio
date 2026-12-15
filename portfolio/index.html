@@ -199,11 +199,13 @@ body.onlight .hint{color:#7a6a58}
 .m-f .ph:nth-child(1){grid-column:span 2;grid-row:span 2}
 
 /* marquee + list */
-.marq{overflow:hidden;white-space:nowrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:calc(var(--u)*1.4) 0;margin-top:calc(var(--u)*3.4);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marq{overflow:hidden;white-space:nowrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:calc(var(--u)*1.1) 0;margin-top:calc(var(--u)*2.4);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .marq div{display:inline-flex;gap:calc(var(--u)*3);animation:marq 38s linear infinite;font-family:var(--serif);font-style:italic;font-size:calc(var(--u)*3);color:var(--champ)}
 .marq span:after{content:"·";margin-left:calc(var(--u)*3);color:var(--bronze)}
 @keyframes marq{to{transform:translateX(-50%)}}
-.more{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(var(--u)*2.4);margin-top:calc(var(--u)*3.4)}
+.more{display:grid;grid-template-columns:repeat(4,1fr);gap:calc(var(--u)*2.2);margin-top:calc(var(--u)*3)}
+.partners{margin-top:calc(var(--u)*2.6);font-family:var(--serif);font-size:calc(var(--u)*1.9);line-height:1.35;color:var(--paper)}
+.partners b{display:block;font-family:var(--sans);font-weight:500;font-size:calc(var(--u)*.85);letter-spacing:.24em;text-transform:uppercase;color:var(--bronze);margin-bottom:calc(var(--u)*.6)}
 .more .it{border-top:1px solid var(--bronze);padding-top:calc(var(--u)*1.3)}
 .more .it h3{font-size:calc(var(--u)*2)}
 .more .it p{font-size:calc(var(--u)*1.05);color:rgba(244,237,226,.72);margin-top:calc(var(--u)*.6)}
@@ -362,6 +364,7 @@ body.onlight .hint{color:#7a6a58}
   .obra .mos .ph:nth-child(1){grid-column:span 2!important;grid-row:span 1!important}
   .obra .m-1{grid-auto-rows:110vw}
   .marq div{font-size:24px}
+  .partners{font-size:20px}.partners b{font-size:11px}
   .more,.crit,.qa,.cmp{grid-template-columns:1fr;gap:14px}
   .more .it h3{font-size:22px}.more .it p,.card p,.q p,.cmp li,.step p,.glist p,.front p,.imob,.contact{font-size:14.5px}
   .card h3{font-size:21px}.card .n{font-size:28px}.card{padding:18px}
@@ -667,10 +670,12 @@ body.onlight .hint{color:#7a6a58}
     <h2 class="r mt2" style="--i:1">Lugares que não podiam errar <em>escolheram a Barra Nobre.</em></h2>
     <div class="more">
       <div class="it r" style="--i:2"><h3>CasaCor Rio</h3><div class="m">Desde 2017</div><p>Ao lado dos arquitetos nos ambientes mais difíceis de executar: montagem com prazo curto e obra em condições adversas. Numa das edições, jatobá no piso, na parede e no teto do mesmo ambiente.</p></div>
-      <div class="it r" style="--i:3"><h3>Hotel Windsor Copacabana</h3><div class="m">180 m²</div><p>Hotelaria em operação, com instalação planejada para não parar o hotel.</p></div>
-      <div class="it r" style="--i:4"><h3>Residências de alto padrão</h3><div class="m">Barra, Ipanema, Leblon, Jardim Oceânico</div><p>Piso, parede, teto, escada e varanda.</p></div>
+      <div class="it r" style="--i:3"><h3>Mostra Artefacto Rio</h3><div class="m">Desde 2019</div><p>Madeira de verdade nos ambientes da mostra da Artefacto, referência em mobiliário de alto padrão no Rio.</p></div>
+      <div class="it r" style="--i:4"><h3>Hotel Windsor Copacabana</h3><div class="m">180 m²</div><p>Hotelaria em operação, com instalação planejada para não parar o hotel.</p></div>
+      <div class="it r" style="--i:5"><h3>Residências de alto padrão</h3><div class="m">Barra, Ipanema, Leblon, Jardim Oceânico</div><p>Piso, parede, teto, escada e varanda.</p></div>
     </div>
-    <div class="marq r" style="--i:5"><div><span>Teatros</span><span>Retrofit</span><span>Residências</span><span>Restaurantes</span><span>Hotelaria</span><span>Escolas</span><span>Cenários</span><span>Turismo</span><span>CasaCor</span><span>Teatros</span><span>Retrofit</span><span>Residências</span><span>Restaurantes</span><span>Hotelaria</span><span>Escolas</span><span>Cenários</span><span>Turismo</span><span>CasaCor</span></div></div>
+    <p class="partners r" style="--i:6"><b>Arquitetos parceiros</b>Ana Lucia Jucá · Paula Muller · Rodrigo Barbosa · Fernanda Medeiros · Rafael Ramos · Citte Arquitetura</p>
+    <div class="marq r" style="--i:7"><div><span>Teatros</span><span>Retrofit</span><span>Residências</span><span>Restaurantes</span><span>Hotelaria</span><span>Escolas</span><span>Cenários</span><span>Turismo</span><span>CasaCor</span><span>Teatros</span><span>Retrofit</span><span>Residências</span><span>Restaurantes</span><span>Hotelaria</span><span>Escolas</span><span>Cenários</span><span>Turismo</span><span>CasaCor</span></div></div>
   </div>
 </section>
 
