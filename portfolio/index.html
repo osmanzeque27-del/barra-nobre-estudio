@@ -189,6 +189,9 @@ body.onlight .hint{color:#7a6a58}
 .m-b .ph:nth-child(1){grid-column:span 2}
 .m-b .ph:nth-child(2){grid-row:span 2}
 .m-c{grid-template-columns:repeat(3,1fr);grid-template-rows:1fr}
+.m-1{grid-template-columns:1fr;grid-template-rows:1fr}
+.m-1 .ph img{object-position:50% 60%}
+.m-art .ph img{object-position:50% 36%}
 .m-d{grid-template-columns:1fr 1fr 1fr;grid-template-rows:1fr 1fr}
 .m-d .ph:nth-child(1){grid-row:span 2;grid-column:span 1}
 .m-e{grid-template-columns:1.5fr 1fr;grid-template-rows:1fr 1fr}
@@ -197,11 +200,13 @@ body.onlight .hint{color:#7a6a58}
 .m-f .ph:nth-child(1){grid-column:span 2;grid-row:span 2}
 
 /* marquee + list */
-.marq{overflow:hidden;white-space:nowrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:calc(var(--u)*1.4) 0;margin-top:calc(var(--u)*3.4);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marq{overflow:hidden;white-space:nowrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:calc(var(--u)*1.1) 0;margin-top:calc(var(--u)*2.4);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .marq div{display:inline-flex;gap:calc(var(--u)*3);animation:marq 38s linear infinite;font-family:var(--serif);font-style:italic;font-size:calc(var(--u)*3);color:var(--champ)}
 .marq span:after{content:"·";margin-left:calc(var(--u)*3);color:var(--bronze)}
 @keyframes marq{to{transform:translateX(-50%)}}
-.more{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(var(--u)*2.4);margin-top:calc(var(--u)*3.4)}
+.more{display:grid;grid-template-columns:repeat(4,1fr);gap:calc(var(--u)*2.2);margin-top:calc(var(--u)*3)}
+.partners{margin-top:calc(var(--u)*2.6);font-family:var(--serif);font-size:calc(var(--u)*1.9);line-height:1.35;color:var(--paper)}
+.partners b{display:block;font-family:var(--sans);font-weight:500;font-size:calc(var(--u)*.85);letter-spacing:.24em;text-transform:uppercase;color:var(--bronze);margin-bottom:calc(var(--u)*.6)}
 .more .it{border-top:1px solid var(--bronze);padding-top:calc(var(--u)*1.3)}
 .more .it h3{font-size:calc(var(--u)*2)}
 .more .it p{font-size:calc(var(--u)*1.05);color:rgba(244,237,226,.72);margin-top:calc(var(--u)*.6)}
@@ -358,7 +363,9 @@ body.onlight .hint{color:#7a6a58}
   .obra .mos{grid-template-columns:1fr 1fr!important;grid-template-rows:none!important;grid-auto-rows:44vw}
   .obra .mos .ph{grid-row:auto!important;grid-column:auto!important}
   .obra .mos .ph:nth-child(1){grid-column:span 2!important;grid-row:span 1!important}
+  .obra .m-1{grid-auto-rows:110vw}
   .marq div{font-size:24px}
+  .partners{font-size:20px}.partners b{font-size:11px}
   .more,.crit,.qa,.cmp{grid-template-columns:1fr;gap:14px}
   .more .it h3{font-size:22px}.more .it p,.card p,.q p,.cmp li,.step p,.glist p,.front p,.imob,.contact{font-size:14.5px}
   .card h3{font-size:21px}.card .n{font-size:28px}.card{padding:18px}
@@ -593,13 +600,11 @@ body.onlight .hint{color:#7a6a58}
       <p class="eyebrow r" style="--i:0">Residência · Ipanema</p>
       <h2 class="r mt2" style="--i:1">Nascimento Silva 555</h2>
       <div class="chips r" style="--i:2"><span class="chip">Escada</span><span class="chip">Espinha de peixe</span><span class="chip">Parede em madeira</span></div>
-      <p class="lead r" style="--i:3">Escada, piso em espinha de peixe e parede na mesma madeira. Degrau, espelho, rodapé e quina: é no encontro que o desenho do arquiteto se perde ou se prova.</p>
-      <p class="note r" style="--i:4">Encontro bem resolvido não aparece na foto. Aparece na vistoria.</p>
+      <p class="lead r" style="--i:3">Escada, piso em espinha de peixe e parede na mesma madeira. Um só material leva o olhar do térreo ao andar de cima e transforma a circulação no ponto alto da casa.</p>
+      <p class="note r" style="--i:4">Quando piso, escada e parede saem da mesma equipe, o projeto inteiro fala uma língua só.</p>
     </div>
-    <div class="mos m-a">
-      <figure class="ph zoomable" style="--i:1"><img data-img="escada-espinha-2" alt="Escada em madeira com piso espinha de peixe"><figcaption>Escada e espinha de peixe</figcaption></figure>
-      <figure class="ph zoomable" style="--i:2"><img data-img="escada-encontro" alt="Encontro de degrau com parede"><figcaption>Encontro</figcaption></figure>
-      <figure class="ph zoomable" style="--i:3"><img data-img="escada-macro" alt="Detalhe do acabamento do degrau"><figcaption>Acabamento do degrau</figcaption></figure>
+    <div class="mos m-1">
+      <figure class="ph zoomable kb" style="--i:1"><img data-img="escada-espinha-2" alt="Escada em madeira com piso espinha de peixe e parede revestida"><figcaption>Escada, piso e parede</figcaption></figure>
     </div>
   </div>
 </section>
@@ -659,17 +664,35 @@ body.onlight .hint{color:#7a6a58}
   </div>
 </section>
 
+<!-- 14b MOSTRA ARTEFACTO -->
+<section class="slide light obra" data-t="Mostra Artefacto Rio · Ana Lúcia Jucá">
+  <div class="in">
+    <div class="txt">
+      <p class="eyebrow r" style="--i:0">Mostra Artefacto Rio</p>
+      <h2 class="r mt2" style="--i:1">Taco Premium</h2>
+      <div class="chips r" style="--i:2"><span class="chip">Projeto Ana Lúcia Jucá</span><span class="chip">Exclusivo Barra Nobre</span><span class="chip">Espinha de peixe</span></div>
+      <p class="lead r" style="--i:3">Na mostra da Artefacto, referência em mobiliário de alto padrão no Rio, o ambiente de Ana Lúcia Jucá pedia um piso à altura dos móveis. A escolha foi o Taco Premium, linha exclusiva da Barra Nobre, paginado em espinha de peixe.</p>
+      <p class="note r" style="--i:4">Desde 2019 na Mostra Artefacto, ao lado dos arquitetos que assinam os ambientes.</p>
+    </div>
+    <div class="mos m-1 m-art">
+      <figure class="ph zoomable kb" style="--i:1"><img data-img="artefacto-taco" alt="Taco Premium em espinha de peixe na sala de jantar da Mostra Artefacto Rio"><figcaption>Taco Premium · Mostra Artefacto Rio</figcaption></figure>
+    </div>
+  </div>
+</section>
+
 <!-- 15 MAIS OBRAS -->
 <section class="slide warm" data-t="Mais assinaturas">
   <div class="in">
     <p class="eyebrow r" style="--i:0">Portfólio por segmento</p>
     <h2 class="r mt2" style="--i:1">Lugares que não podiam errar <em>escolheram a Barra Nobre.</em></h2>
     <div class="more">
-      <div class="it r" style="--i:2"><h3>CasaCor Rio</h3><div class="m">100 m²</div><p>Jatobá no piso, na parede e no teto do mesmo ambiente.</p></div>
-      <div class="it r" style="--i:3"><h3>Hotel Windsor Copacabana</h3><div class="m">180 m²</div><p>Hotelaria em operação, com instalação planejada para não parar o hotel.</p></div>
-      <div class="it r" style="--i:4"><h3>Residências de alto padrão</h3><div class="m">Barra, Ipanema, Leblon, Jardim Oceânico</div><p>Piso, parede, teto, escada e varanda.</p></div>
+      <div class="it r" style="--i:2"><h3>CasaCor Rio</h3><div class="m">Desde 2017</div><p>Ao lado dos arquitetos nos ambientes mais difíceis de executar: montagem com prazo curto e obra em condições adversas. Numa das edições, jatobá no piso, na parede e no teto do mesmo ambiente.</p></div>
+      <div class="it r" style="--i:3"><h3>Mostra Artefacto Rio</h3><div class="m">Desde 2019</div><p>Madeira de verdade nos ambientes da mostra da Artefacto, referência em mobiliário de alto padrão no Rio.</p></div>
+      <div class="it r" style="--i:4"><h3>Hotel Windsor Copacabana</h3><div class="m">180 m²</div><p>Hotelaria em operação, com instalação planejada para não parar o hotel.</p></div>
+      <div class="it r" style="--i:5"><h3>Residências de alto padrão</h3><div class="m">Barra, Ipanema, Leblon, Jardim Oceânico</div><p>Piso, parede, teto, escada e varanda.</p></div>
     </div>
-    <div class="marq r" style="--i:5"><div><span>Teatros</span><span>Retrofit</span><span>Residências</span><span>Restaurantes</span><span>Hotelaria</span><span>Escolas</span><span>Cenários</span><span>Turismo</span><span>CasaCor</span><span>Teatros</span><span>Retrofit</span><span>Residências</span><span>Restaurantes</span><span>Hotelaria</span><span>Escolas</span><span>Cenários</span><span>Turismo</span><span>CasaCor</span></div></div>
+    <p class="partners r" style="--i:6"><b>Arquitetos parceiros</b>Ana Lúcia Jucá · Paula Muller · Rodrigo Barbosa · Fernanda Medeiros · Rafael Ramos · Citte Arquitetura</p>
+    <div class="marq r" style="--i:7"><div><span>Teatros</span><span>Retrofit</span><span>Residências</span><span>Restaurantes</span><span>Hotelaria</span><span>Escolas</span><span>Cenários</span><span>Turismo</span><span>CasaCor</span><span>Teatros</span><span>Retrofit</span><span>Residências</span><span>Restaurantes</span><span>Hotelaria</span><span>Escolas</span><span>Cenários</span><span>Turismo</span><span>CasaCor</span></div></div>
   </div>
 </section>
 
@@ -825,7 +848,7 @@ body.onlight .hint{color:#7a6a58}
   <div class="ctrl">
     <button id="bIdx" aria-label="Índice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 6h16M4 12h16M4 18h10"/></svg></button>
     <button id="bPrev" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button>
-    <span class="count" id="count">01 / 23</span>
+    <span class="count" id="count">01 / 24</span>
     <button id="bNext" aria-label="Próximo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button>
     <button id="bFs" aria-label="Tela cheia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
   </div>
@@ -834,7 +857,7 @@ body.onlight .hint{color:#7a6a58}
 <div class="lb" id="lb"><img alt=""><p>Toque para fechar</p></div>
 <div class="grain"></div>
 
-<script>var IMG={"tmr-palco":"/portfolio/img/tmr-palco.jpg","cec-palco":"/portfolio/img/cec-palco.jpg","escada-espinha-2":"/portfolio/img/escada-espinha-2.jpg","residencial-barra-painel":"/portfolio/img/residencial-barra-painel.jpg","satyricon-corredor":"/portfolio/img/satyricon-corredor.jpg","fir-cadeiras":"/portfolio/img/fir-cadeiras.jpg","casa-joana-teto":"/portfolio/img/casa-joana-teto.jpg","logo-wood":"/portfolio/img/logo-wood.png","tmr-curva":"/portfolio/img/tmr-curva.jpg","tmr-fachada":"/portfolio/img/tmr-fachada.jpg","tmr-cortina":"/portfolio/img/tmr-cortina.jpg","cec-piano":"/portfolio/img/cec-piano.jpg","cec-corredor":"/portfolio/img/cec-corredor.jpg","cec-degraus":"/portfolio/img/cec-degraus.jpg","cec-fachada":"/portfolio/img/cec-fachada.jpg","fir-mesa":"/portfolio/img/fir-mesa.jpg","fir-curva":"/portfolio/img/fir-curva.jpg","aqr-tanque":"/portfolio/img/aqr-tanque.jpg","aqr-logo":"/portfolio/img/aqr-logo.jpg","macro-veio":"/portfolio/img/macro-veio.jpg","residencial-barra-estar":"/portfolio/img/residencial-barra-estar.jpg","residencial-barra-piso":"/portfolio/img/residencial-barra-piso.jpg","residencial-barra-sala":"/portfolio/img/residencial-barra-sala.jpg","residencial-barra-parede":"/portfolio/img/residencial-barra-parede.jpg","escada-encontro":"/portfolio/img/escada-encontro.jpg","escada-macro":"/portfolio/img/escada-macro.jpg","casa-joana-teto-2":"/portfolio/img/casa-joana-teto-2.jpg","casa-joana-janela":"/portfolio/img/casa-joana-janela.jpg","satyricon-salao":"/portfolio/img/satyricon-salao.jpg","satyricon-mesas":"/portfolio/img/satyricon-mesas.jpg","obra-espinha-montagem":"/portfolio/img/obra-espinha-montagem.jpg","ivan-predio":"/portfolio/img/ivan-predio.jpg","equipe-instalacao":"/portfolio/img/equipe-instalacao.jpg","obra-contrapiso":"/portfolio/img/obra-contrapiso.jpg","ivan-corte":"/portfolio/img/ivan-corte.jpg","obra-pecas":"/portfolio/img/obra-pecas.jpg","am-cumaru":"/portfolio/img/am-cumaru.jpg","am-ipe":"/portfolio/img/am-ipe.jpg","am-peroba":"/portfolio/img/am-peroba.jpg","am-sucupira":"/portfolio/img/am-sucupira.jpg","am-tauari":"/portfolio/img/am-tauari.jpg","am-teca":"/portfolio/img/am-teca.jpg","logo-cream":"/portfolio/img/logo-cream.png"};document.querySelectorAll("[data-img]").forEach(function(i){i.src=IMG[i.dataset.img]});document.querySelectorAll("[data-cov]").forEach(function(e){e.style.setProperty("--cov","url("+IMG[e.dataset.cov]+")")});
+<script>var IMG={"tmr-palco":"/portfolio/img/tmr-palco.jpg","cec-palco":"/portfolio/img/cec-palco.jpg","escada-espinha-2":"/portfolio/img/escada-espinha-2.jpg","residencial-barra-painel":"/portfolio/img/residencial-barra-painel.jpg","satyricon-corredor":"/portfolio/img/satyricon-corredor.jpg","fir-cadeiras":"/portfolio/img/fir-cadeiras.jpg","casa-joana-teto":"/portfolio/img/casa-joana-teto.jpg","logo-wood":"/portfolio/img/logo-wood.png","tmr-curva":"/portfolio/img/tmr-curva.jpg","tmr-fachada":"/portfolio/img/tmr-fachada.jpg","tmr-cortina":"/portfolio/img/tmr-cortina.jpg","cec-piano":"/portfolio/img/cec-piano.jpg","cec-corredor":"/portfolio/img/cec-corredor.jpg","cec-degraus":"/portfolio/img/cec-degraus.jpg","cec-fachada":"/portfolio/img/cec-fachada.jpg","fir-mesa":"/portfolio/img/fir-mesa.jpg","fir-curva":"/portfolio/img/fir-curva.jpg","aqr-tanque":"/portfolio/img/aqr-tanque.jpg","aqr-logo":"/portfolio/img/aqr-logo.jpg","macro-veio":"/portfolio/img/macro-veio.jpg","residencial-barra-estar":"/portfolio/img/residencial-barra-estar.jpg","residencial-barra-piso":"/portfolio/img/residencial-barra-piso.jpg","residencial-barra-sala":"/portfolio/img/residencial-barra-sala.jpg","residencial-barra-parede":"/portfolio/img/residencial-barra-parede.jpg","casa-joana-teto-2":"/portfolio/img/casa-joana-teto-2.jpg","casa-joana-janela":"/portfolio/img/casa-joana-janela.jpg","satyricon-salao":"/portfolio/img/satyricon-salao.jpg","satyricon-mesas":"/portfolio/img/satyricon-mesas.jpg","obra-espinha-montagem":"/portfolio/img/obra-espinha-montagem.jpg","ivan-predio":"/portfolio/img/ivan-predio.jpg","equipe-instalacao":"/portfolio/img/equipe-instalacao.jpg","obra-contrapiso":"/portfolio/img/obra-contrapiso.jpg","ivan-corte":"/portfolio/img/ivan-corte.jpg","artefacto-taco":"/portfolio/img/artefacto-taco.jpg","obra-pecas":"/portfolio/img/obra-pecas.jpg","am-cumaru":"/portfolio/img/am-cumaru.jpg","am-ipe":"/portfolio/img/am-ipe.jpg","am-peroba":"/portfolio/img/am-peroba.jpg","am-sucupira":"/portfolio/img/am-sucupira.jpg","am-tauari":"/portfolio/img/am-tauari.jpg","am-teca":"/portfolio/img/am-teca.jpg","logo-cream":"/portfolio/img/logo-cream.png"};document.querySelectorAll("[data-img]").forEach(function(i){i.src=IMG[i.dataset.img]});document.querySelectorAll("[data-cov]").forEach(function(e){e.style.setProperty("--cov","url("+IMG[e.dataset.cov]+")")});
 (function(){
   var slides=[].slice.call(document.querySelectorAll('.slide')),N=slides.length,cur=-1,lock=false;
   var prog=document.getElementById('prog'),count=document.getElementById('count'),hint=document.getElementById('hint');
